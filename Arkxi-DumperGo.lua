@@ -17,21 +17,21 @@
                                 file. Set alsoWriteFullTxt = true.
 
     USAGE
-      loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
 
     CUSTOMISE WITHOUT EDITING THE FILE (set before running):
       getgenv().ArkxiDumperConfig = { maxDecompiles = 300, scanGC = true }
 
     USE THE RESULT IN YOUR OWN SCRIPT (the file returns this table and also
     stores it in getgenv().ArkxiDump):
-      local Dump = loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
+      local Dump = loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
       for _, r in ipairs(Dump.remotes) do print(r.class, r.path) end
       local refs = Dump.xref["BuyItem"]          -- scripts + call lines that use it
       if refs then print(#refs.scripts, "scripts reference BuyItem") end
       Dump.remotes / Dump.worldTargets / Dump.scripts / Dump.xref / Dump.extras / Dump.stats
 ]]
 
-local VERSION = "9.0"
+local VERSION = "1.0"
 
 --------------------------------------------------------------------------------
 -- CONFIG

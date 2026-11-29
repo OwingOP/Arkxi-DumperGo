@@ -3,7 +3,7 @@
 -- do `Remotes.BuyItem` instead of repeating long WaitForChild chains.
 -- Remotes that share a name are numbered (Name, Name_2, ...).
 
-local URL = "https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
+local URL = "https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
 local Dump = getgenv().ArkxiDump or loadstring(game:HttpGet(URL))()
 
 local RESERVED = {

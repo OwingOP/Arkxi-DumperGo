@@ -2,7 +2,7 @@
 -- Writes remotes, interaction targets, scripts and the remote cross-reference to a
 -- JSON file you can feed to documentation generators, diff tools or CI checks.
 
-local URL = "https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
+local URL = "https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
 local Dump = getgenv().ArkxiDump or loadstring(game:HttpGet(URL))()
 
 local HttpService = game:GetService("HttpService")

@@ -3,7 +3,7 @@
 -- scripts reference each one, and the call lines found in the decompiled code.
 -- Useful for documenting a networking layer or finding remotes nothing uses.
 
-local URL = "https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
+local URL = "https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
 local Dump = getgenv().ArkxiDump or loadstring(game:HttpGet(URL))()
 
 local rows = {}

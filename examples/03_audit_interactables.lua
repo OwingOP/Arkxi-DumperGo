@@ -3,7 +3,7 @@
 -- problems: missing prompt text, disabled prompts, very large activation distances.
 -- Read-only, so it is safe to run in any place you are testing or reviewing.
 
-local URL = "https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
+local URL = "https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"
 local Dump = getgenv().ArkxiDump or loadstring(game:HttpGet(URL))()
 
 local MAX_PROMPT_DISTANCE = 20
