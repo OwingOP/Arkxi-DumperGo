@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Arkxi-DumperGo: dump, export, explore" width="100%">
+</p>
+
 # Arkxi-DumperGo
 
 An inspection and documentation tool for Roblox places. Run it in a game and it produces a structured, sorted map of how the place is built: remotes, interactable objects, scripts, and which scripts use which remotes. It also hands your own tooling a ready-to-use `Dump` table.
