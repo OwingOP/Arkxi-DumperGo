@@ -1,6 +1,6 @@
 --[[
     ╔══════════════════════════════════════════════════════════════╗
-    ║                  ARKXI-DUMPERGO v9.0 (FULL)                  ║
+    ║                  ARKXI-DUMPERGO v1.0 (FULL)                  ║
     ║            by Arkxi Hub | Single-File Clean Dump             ║
     ╚══════════════════════════════════════════════════════════════╝
     Universal Roblox game dumper. MIT licensed. Works on any executor that
