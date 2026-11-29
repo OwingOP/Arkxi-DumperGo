@@ -16,7 +16,7 @@ It only reads what your client can already see. Server scripts and ServerStorage
 ## Quick start
 
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
 ```
 
 Wait for the `Complete!` message, then open your executor's `workspace` folder.
@@ -57,7 +57,7 @@ A full dump of a large place can be several MB, more than most chat windows acce
 The file returns a table, also stored in `getgenv().ArkxiDump`:
 
 ```lua
-local Dump = loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
+local Dump = loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
 
 for _, remote in ipairs(Dump.remotes) do
     print(remote.class, remote.path)
@@ -107,7 +107,7 @@ getgenv().ArkxiDumperConfig = {
     scanGC = true,
     alsoWriteFullTxt = true,
 }
-loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingSaki/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/OwingOP/Arkxi-DumperGo/main/Arkxi-DumperGo.lua"))()
 ```
 
 | Option | Default | Meaning |
